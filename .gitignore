@@ -41,11 +41,11 @@ tmp/**
 # ======================
 # OS & Editor Junk
 # ======================
-.DS_Store          # macOS
-Thumbs.db          # Windows
-*.swp              # Vim
+.DS_Store
+Thumbs.db
+*.swp
 *.swo
-*~                 # Backup files (Emacs, gedit, etc.)
+*~
 
 # ======================
 # Ignore Certificates
@@ -55,3 +55,8 @@ Thumbs.db          # Windows
 *.key
 *.der
 
+
+# Moved from .gitattributes
+.idea/
+*.log
+test_output/
